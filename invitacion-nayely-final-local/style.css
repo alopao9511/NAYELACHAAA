@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fce4ec; /* Color rosado suave */
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 500px;
+    width: 90%;
+    margin: 20px;
+    background: #fff; /* Fondo blanco */
+    padding: 30px;
+    border-radius: 20px; /* Bordes redondeados */
+    box-shadow: 0px 10px 20px rgba(255, 182, 193, 0.5); /* Sombra rosada suave */
+}
+
+.container h1 {
+    font-size: 2rem;
+    color: #e91e63; /* Color rosado intenso */
+    font-family: 'Great Vibes', cursive; /* Fuente cursiva y elegante */
+}
+
+.container p {
+    font-size: 1rem;
+    color: #ad1457; /* Color rosa oscuro */
+    margin-bottom: 10px;
+}
+
+.michi-gif {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+}
+
+.emotion-message {
+    background: linear-gradient(135deg, #fff5f7 0%, #ffe0e6 100%);
+    border-left: 5px solid #e91e63;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px 0;
+    box-shadow: 0px 4px 12px rgba(233, 30, 99, 0.15);
+    text-align: left;
+}
+
+.emotion-message p {
+    color: #ad1457;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.emotion-message p:last-child {
+    margin-bottom: 0;
+}
+
+.container .btn {
+    display: flex;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+.btn a {
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(45deg, #f48fb1, #ec407a); /* Degradado rosado */
+    padding: 12px 30px;
+    border-radius: 12px; /* Bordes redondeados más suaves */
+    box-shadow: 0.5rem 1rem 2rem rgba(236, 64, 122, 0.4); /* Sombra más suave */
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.btn a:hover {
+    background: linear-gradient(45deg, #ec407a, #d81b60); /* Degradado más oscuro al pasar el mouse */
+    transform: translateY(-5px); /* Efecto de levantar el botón al pasar el mouse */
+    box-shadow: 0.5rem 1.5rem 3rem rgba(236, 64, 122, 0.5);
+}
+
+/* Estilo adicional para la paleta de comentarios */
+.comment-form {
+    display: flex;
+    flex-direction: column; /* Alinea los elementos en columna */
+    gap: 10px; /* Espacio entre los elementos del formulario */
+    width: 100%;
+}
+
+.comment-form label, 
+.comment-form input, 
+.comment-form button {
+    width: 100%; /* Asegura que ocupen todo el ancho del contenedor */
+}
+
+.comment-form input {
+    padding: 12px;
+    border: 1px solid #ffc1e3;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.comment-form button {
+    padding: 12px;
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+.comment-form button:hover {
+    background-color: #d81b60; /* Color más oscuro al pasar el mouse */
+}
+
+/* Calendar styles */
+#calendar-container {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.flatpickr-calendar {
+    width: 100% !important;
+    max-width: 300px; /* Ajustable */
+    margin: 0 auto;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+/* Heart animation styles */
+#heart-container {
+    text-align: center;
+    margin: 10px 0;
+}
+
+#heart-icon {
+    font-size: 3em; /* Tamaño inicial */
+    color: #ccc; /* Color inicial gris */
+    transition: transform 0.3s ease, color 0.3s ease;
+    display: inline-block;
+}
+
+@keyframes latido {
+    0%   { transform: scale(1); }
+    25%  { transform: scale(1.3); }
+    50%  { transform: scale(1); }
+    75%  { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+.latido {
+    animation: latido 0.6s ease-in-out;
+}
+
+/* Message Box Styles */
+.message-box {
+    background: linear-gradient(135deg, #fff5f7 0%, #ffe0e6 100%);
+    border-left: 5px solid #e91e63;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 15px 0;
+    box-shadow: 0px 4px 12px rgba(233, 30, 99, 0.15);
+    text-align: left;
+}
+
+.message-box p {
+    color: #ad1457;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.message-box p:last-child {
+    margin-bottom: 0;
+}
+
+.message-box strong {
+    color: #e91e63;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .container h1 {
+        font-size: 1.6rem;
+    }
+
+    .container .btn {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .btn a {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .container h1 {
+        font-size: 1.4rem;
+    }
+
+    .emotion-message p, .message-box p {
+        font-size: 0.85rem;
+    }
+}
+
+.back-btn {
+    background: linear-gradient(45deg, #90caf9, #64b5f6) !important;
+}
+
+.whatsapp-btn {
+    background: linear-gradient(45deg, #25d366, #20ba5a) !important;
+}

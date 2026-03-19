@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Lo sabía!</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+
+    <style>
+        .michi-gif {
+            width: 220px;
+            display: block;
+            margin: 20px auto;
+            animation: aparecer 1s ease;
+        }
+
+        @keyframes aparecer {
+            from {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body onload="lanzarConfetti()">
+
+    <div class="container">
+        <!-- 🔥 RUTA CORREGIDA -->
+        <img src="images/michi-celebracion.gif" alt="Michi Si" class="michi-gif">
+        
+        <h1>¡Heheheh, lo sabía, Nayely! 🎉</h1>
+        
+        <!-- Mensaje emotivo -->
+        <div class="emotion-message">
+            <p>No puedo creer que hayas dicho que sí. Después de todo este tiempo, la distancia y los cambios, mi corazón está rebosando de emoción al pensar que pronto volveré a verte.</p>
+            <p>Nayely, no sabes lo mucho que significa para mí esta oportunidad de reencontrarnos. Cada día que estuvimos separados pensé en ti, y ahora que tengo la posibilidad de verte de nuevo, me siento el hombre más feliz del mundo.</p>
+            <p>Gracias por ser sincera, por darme esta chance y por estar dispuesta a intentarlo de nuevo conmigo. 💙</p>
+        </div>
+        
+        <!-- Formulario de deseos -->
+        <h2>Escribe 2 cosas que te gustaría hacer conmigo:</h2>
+        <form class="comment-form" id="commentForm">
+            <label for="wish1">Deseo 1:</label>
+            <input type="text" id="wish1" name="wish1" placeholder="Escribe tu primer deseo..." required>
+
+            <label for="wish2">Deseo 2:</label>
+            <input type="text" id="wish2" name="wish2" placeholder="Escribe tu segundo deseo..." required>
+            
+            <div id="heart-container">
+                <span id="heart-icon">🤍</span>
+            </div>
+
+            <button type="submit" id="send-whatsapp">Enviar por WhatsApp</button>
+        </form>
+        
+        <!-- Calendario -->
+        <div id="calendar-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- 🎉 Confetti automático -->
+    <script>
+        function lanzarConfetti() {
+            confetti({
+                particleCount: 200,
+                spread: 80,
+                origin: { y: 0.6 }
+            });
+        }
+    </script>
+
+</body>
+</html>
